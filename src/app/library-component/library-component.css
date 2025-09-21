@@ -1,0 +1,151 @@
+/* 🎨 Colors */
+:root {
+  --primary-color: #1a237e;
+  --dark-primary-color: #0f1041;
+  --accent-color: #2962ff;
+  --sub-yellow: #ffca00;
+}
+
+/* Wrapper */
+#wrap {
+  width: 100%;
+  max-width: 700px;
+  margin: 30px auto;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.25);
+  border-radius: 6px;
+  overflow: hidden;
+  background: #fff;
+}
+
+/* Header */
+.input::before {
+  content: '';
+  display: block;
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 200px;
+  background: var(--dark-primary-color);
+}
+
+.input-header {
+  position: relative;
+  padding: 40px 20px 20px;
+  color: #fff;
+}
+
+.input-header h1 {
+  font-size: 2em;
+  font-weight: 300;
+  margin: 0;
+}
+
+/* Content */
+.input-content {
+  position: relative;
+  padding: 30px 40px;
+  background: #fff;
+  z-index: 10;
+}
+
+.input-content h2 {
+  margin-bottom: 30px;
+  font-size: 1.3em;
+  font-weight: bold;
+}
+
+.input-content h2 span {
+  margin-left: 10px;
+  padding: 3px 6px;
+  border: 1px solid var(--sub-yellow);
+  border-radius: 4px;
+  font-size: 0.8rem;
+  color: var(--sub-yellow);
+}
+
+/* Input Box */
+.inputbox {
+  margin-bottom: 25px;
+  position: relative;
+  padding-left: 160px;
+}
+
+.inputbox-title {
+  position: absolute;
+  top: 12px; left: 0;
+  width: 140px;
+  color: #666;
+  font-weight: bold;
+}
+
+.inputbox-content {
+  position: relative;
+}
+
+.inputbox-content input {
+  width: 100%;
+  border: none;
+  border-bottom: 1px solid #ccc;
+  font-size: 14px;
+  padding: 5px 0;
+  outline: none;
+  background: none;
+}
+
+.inputbox-content input:focus ~ label,
+.inputbox-content input:valid ~ label {
+  color: var(--accent-color);
+  transform: translateY(-18px);
+  font-size: 0.85em;
+}
+
+.inputbox-content input:focus ~ .underline {
+  width: 100%;
+}
+
+.inputbox-content label {
+  position: absolute;
+  top: 0; left: 0;
+  color: #aaa;
+  cursor: text;
+  transition: all 0.2s ease;
+}
+
+.inputbox-content .underline {
+  position: absolute;
+  bottom: -1px; left: 0;
+  width: 0; height: 2px;
+  background: var(--accent-color);
+  transition: width 0.2s ease;
+}
+
+/* Buttons */
+.btns {
+  padding-left: 160px;
+}
+
+.btns .btn {
+  margin-right: 8px;
+  padding: 10px 20px;
+  border: 1px solid #ccc;
+  border-radius: 3px;
+  font-size: 1em;
+  cursor: pointer;
+  transition: 0.2s ease;
+  background: #f5f5f5;
+  color: #555;
+}
+
+.btns .btn:hover {
+  transform: translateY(-2px);
+}
+
+.btns .btn-confirm {
+  /* background: var(--accent-color);
+  border-color: var(--accent-color); */
+  color: #16b7e3;
+}
+
+.btns .btn-cancel {
+  background: #f5f5f5;
+  color: #555;
+}
